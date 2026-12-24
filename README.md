@@ -71,8 +71,8 @@ mesure dans `solutions/` (essayez avant de regarder).
 
 - **Texte du guide** : [CC BY 4.0](LICENSE-DOCS) — vous pouvez le réutiliser
   et l'adapter en citant l'auteur.
-- **Code** (fichiers du dossier `sql/` et exemples SQL contenus dans le
-  guide) : [MIT](LICENSE).
+- **Code** (fichiers des dossiers `sql/` et `solutions/`, et exemples SQL contenus
+  dans le guide) : [MIT](LICENSE).
 
 **Auteur :** Belvinard Pouadjeu — Développeur Java / Spring Boot
 [Portfolio](https://belvinard-resume.netlify.app/)
